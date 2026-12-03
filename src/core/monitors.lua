@@ -35,12 +35,12 @@ hl.monitor({
     sdr_eotf = "srgb"
 })
 
--- Thinkpad built-in monitor
+-- Laptop built-in monitor
 hl.monitor({
     output   = "eDP-1",
     mode     = "2560x1600@165",
     position = "2560x0",
-    scale    = 1.6
+    scale    = 1
 })
 
 -- Primary monitor
